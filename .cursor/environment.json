@@ -1,0 +1,17 @@
+{
+  "name": "CursorUI",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "pages-dev",
+      "command": "npm run dev",
+      "description": "Wrangler Pages dev server serving public/ on http://localhost:8788"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Wrangler Pages dev",
+      "port": 8788
+    }
+  ]
+}
