@@ -1,0 +1,14 @@
+{
+  "name": "cursorui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static site served from public/ and deployed to Cloudflare Pages.",
+  "scripts": {
+    "dev": "wrangler pages dev public --port 8788",
+    "serve": "npx --yes serve public --listen 8788",
+    "deploy": "wrangler pages deploy public"
+  },
+  "devDependencies": {
+    "wrangler": "^4.42.0"
+  }
+}
